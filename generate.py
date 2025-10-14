@@ -1,3 +1,4 @@
+# experimenting with different guitar style prompts to vary generated clips
 import torch
 import soundfile as sf
 import numpy as np
