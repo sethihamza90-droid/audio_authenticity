@@ -1,4 +1,5 @@
 # experimenting with different guitar style prompts to vary generated clips
+# generated first batch of clips, comparing spectral content to GuitarSet recordings
 import torch
 import soundfile as sf
 import numpy as np
