@@ -28,7 +28,7 @@ def load_audio(path, sr=SAMPLE_RATE, duration=DURATION):
         audio = np.pad(audio, (0, target_len - len(audio)))
     return audio
 
-
+# MFCC captures timbral texture — 40 coefficients chosen to balance detail and dimensionality
 def extract_features(audio, sr=SAMPLE_RATE):
     # MFCC
     mfcc = librosa.feature.mfcc(
