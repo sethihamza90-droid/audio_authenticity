@@ -34,6 +34,8 @@ def extract_features(audio, sr=SAMPLE_RATE):
     mfcc = librosa.feature.mfcc(
         y=audio, sr=sr, n_mfcc=N_MFCC, hop_length=HOP_LENGTH
     )
+
+    # chroma and mel added to capture harmonic and energy content alongside timbral features
     # Chroma
     chroma = librosa.feature.chroma_cqt(
         y=audio, sr=sr, hop_length=HOP_LENGTH, n_chroma=N_CHROMA
