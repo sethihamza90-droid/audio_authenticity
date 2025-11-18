@@ -14,7 +14,7 @@ N_MELS        = 64
 HOP_LENGTH    = 512
 SEED          = 42
 
-
+# fix: resample all audio to 22050Hz — generated clips are 32000Hz, real clips vary
 def load_audio(path, sr=SAMPLE_RATE, duration=DURATION):
     audio, orig_sr = sf.read(path, dtype="float32")
     if audio.ndim > 1:
