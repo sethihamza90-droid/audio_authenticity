@@ -1,3 +1,4 @@
+# dataset complete: 360 clips (180 real, 180 generated), shape (360, 116, 216), balanced
 import numpy as np
 import librosa
 import soundfile as sf
