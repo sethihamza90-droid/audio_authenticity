@@ -1,3 +1,4 @@
+# batch norm stabilises training, dropout prevents overfitting on small dataset
 import torch
 import torch.nn as nn
 
