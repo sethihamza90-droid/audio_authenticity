@@ -39,6 +39,7 @@ def train():
 
     model     = AudioAuthenticityNet().to(DEVICE)
     criterion = nn.CrossEntropyLoss()
+    # weight decay added to Adam to further regularise on 288 training samples
     optimizer = torch.optim.Adam(model.parameters(), lr=LR, weight_decay=1e-4)
     scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=EPOCHS)
 
