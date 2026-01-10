@@ -66,7 +66,7 @@ def evaluate():
         for j in range(2):
             axes[0].text(j, i, cm[i, j], ha="center", va="center",
                         fontsize=16, color="white" if cm[i, j] > cm.max()/2 else "black")
-
+    # MFCC comparison plot to visualise class separation at population level
     # spectral analysis — mean MFCC per class
     X_np = X.numpy()
     y_np = y.numpy()
