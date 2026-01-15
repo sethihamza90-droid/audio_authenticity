@@ -86,7 +86,7 @@ def evaluate():
     plt.tight_layout()
     plt.savefig("data/evaluation.png", dpi=150)
     print("Saved data/evaluation.png")
-
+    # L2 distance between mean MFCCs — lines look similar visually but classifier still works
     # print spectral distance
     dist = np.linalg.norm(real_mfcc - gen_mfcc)
     print(f"\nMFCC L2 distance (real vs generated) : {dist:.3f}")
