@@ -1,3 +1,4 @@
+# finding: model detects subtle distributional differences not visible in mean MFCC plot
 import numpy as np
 import torch
 from torch.utils.data import DataLoader, TensorDataset, random_split
