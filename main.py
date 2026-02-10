@@ -1,3 +1,4 @@
+# borderline clips: gen_0002.wav (0.580) and 00_BN3-119-G (0.685) — lowest confidence, most interesting
 import numpy as np
 import torch
 import soundfile as sf
