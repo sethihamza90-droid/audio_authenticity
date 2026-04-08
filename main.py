@@ -1,5 +1,6 @@
 # borderline clips: gen_0002.wav (0.580) and 00_BN3-119-G (0.685) — lowest confidence, most interesting
 # open question: does this classifier generalise to AudioCraft or Stable Audio generated clips?
+# next step: test classifier on AudioCraft-generated audio to probe generalisation
 import numpy as np
 import torch
 import soundfile as sf
